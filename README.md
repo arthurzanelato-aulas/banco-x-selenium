@@ -1,6 +1,22 @@
 # Banco X · Testes automatizados com Selenium
 
-Nesta atividade, você vai usar **Selenium WebDriver** para interagir com o Banco X no Chrome e **JUnit 5** para verificar o resultado. O Banco X é uma simulação que roda no computador.
+Nesta aula, você vai usar **Selenium WebDriver** para interagir com aplicações web no Chrome e **JUnit 5** para verificar os resultados dos testes. Primeiro, vamos conhecer o ParaBank em uma demonstração guiada. Depois, vamos praticar no Banco X, uma simulação que roda no computador.
+
+## Demonstração inicial · ParaBank
+
+O [ParaBank](https://parabank.parasoft.com/parabank/index.htm) é um ambiente público de demonstração da Parasoft. Antes da atividade, vamos inspecionar manualmente o HTML no navegador, entender o Maven e executar três testes automatizados.
+
+**[Baixar ParaBank-Demonstracao.zip](downloads/ParaBank-Demonstracao.zip?raw=true)**
+
+| Teste | O que será demonstrado |
+| --- | --- |
+| `localizarElementos()` | Localização por `name` e seletor CSS; verificação da visibilidade dos campos e da habilitação do botão. |
+| `preencherFormulario()` | Preenchimento com `sendKeys()` e validação dos valores com JUnit. |
+| `acessarCadastro()` | Clique no link Register, espera explícita e validação do título e da URL. |
+
+A demonstração não realiza login, não cria contas e não envia transações. Ela depende de acesso à internet. O ZIP contém um projeto Maven independente e um README com instruções e explicações dos comandos. Requisitos: JDK 17 ou superior, Eclipse com suporte a Maven e Google Chrome.
+
+Esta etapa é uma demonstração guiada, não uma atividade avaliativa. Caso o ParaBank esteja indisponível, podemos continuar com o Banco X local.
 
 ## Baixe o projeto da etapa
 

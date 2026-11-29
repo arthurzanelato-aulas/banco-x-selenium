@@ -6,7 +6,7 @@ Nesta aula, você vai usar **Selenium WebDriver** para interagir com aplicaçõe
 
 O [ParaBank](https://parabank.parasoft.com/parabank/index.htm) é um ambiente público de demonstração da Parasoft. Antes da atividade, vamos inspecionar manualmente o HTML no navegador, entender o Maven e executar três testes automatizados.
 
-**[Baixar ParaBank-Demonstracao.zip](downloads/ParaBank-Demonstracao.zip?raw=true)**
+**[Baixar ParaBank-Demonstracao.zip](https://raw.githubusercontent.com/arthurzanelato-aulas/banco-x-selenium/main/downloads/ParaBank-Demonstracao.zip)**
 
 | Teste | O que será demonstrado |
 | --- | --- |
